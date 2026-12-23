@@ -312,3 +312,15 @@ img { display: block; max-width: 100%; }
     grid-template-columns: 1fr;
   }
 }
+.certifications-section {
+  padding: 100px 8%;
+  background: var(--cream);
+  color: var(--charcoal);
+}
+.certifications-section .achievement-card a {
+  display: inline-block;
+  margin-top: 18px;
+  color: var(--wine);
+  font-size: 12px;
+  text-decoration: none;
+}

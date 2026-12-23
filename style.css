@@ -282,3 +282,33 @@ img { display: block; max-width: 100%; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+#achievements {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+#achievements .section-heading {
+  margin-bottom: 45px;
+}
+#achievements .achievement-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+#achievements .achievement-card {
+  padding: 30px;
+  border-radius: 18px;
+  min-height: 230px;
+  transition: transform 0.3s ease;
+}
+#achievements .achievement-card:hover {
+  transform: translateY(-6px);
+}
+#achievements .mini-label {
+  letter-spacing: 2px;
+  font-size: 11px;
+}
+@media (max-width: 768px) {
+  #achievements .achievement-grid {
+    grid-template-columns: 1fr;
+  }
+}
